@@ -1,0 +1,16 @@
+{
+    "app":  "LoadPath Studio",
+    "versions":  [
+                     {
+                         "version":  "0.1.0",
+                         "date":  "24 December 2026",
+                         "whatsNew":  [
+                                          "The first test build with an installer.",
+                                          "The program tells you when a newer version is out, and updates itself when you say so.",
+                                          "The version number is in the title bar and in the saved report."
+                                      ],
+                         "size":  18666260,
+                         "sha256":  "279dfbbfe2a9781a9da1c8f74b62889f7ca71a088596b7152c879a17d8c8b855"
+                     }
+                 ]
+}
