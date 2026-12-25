@@ -2,6 +2,15 @@
     "app":  "LoadPath Studio",
     "versions":  [
                      {
+                         "version":  "0.1.1",
+                         "date":  "25 December 2026",
+                         "whatsNew":  [
+                                          "New colour theme: Dark grey. Find it in Settings."
+                                      ],
+                         "size":  18669084,
+                         "sha256":  "d0aee400b94067b8e3794f3f3a6d8ddabf055ad54da4bf81b89781f91fb049ba"
+                     },
+                     {
                          "version":  "0.1.0",
                          "date":  "24 December 2026",
                          "whatsNew":  [
