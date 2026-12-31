@@ -2,6 +2,21 @@
     "app":  "LoadPath Studio",
     "versions":  [
                      {
+                         "version":  "0.2.0",
+                         "date":  "31 December 2026",
+                         "whatsNew":  [
+                                          "New: step 7, the Test Bench. Pull the part by hand until it snaps, set objects on it, hang or drop them, and warm the air round it.",
+                                          "The Test Bench is experimental: new and still rough. Step 5 gives the figures to trust.",
+                                          "A part saved with its infill drawn in: a 3MF now sets Arachne walls for Bambu Studio, so slicing does not get stuck.",
+                                          "Step 5 now suggests attaching the sliced file, so it tests the print itself, with its walls, infill and layers.",
+                                          "Step 5 says when the detail is too low to rely on \"Breaks at\", with a button that runs it at Ultra.",
+                                          "\"Slope flat ceilings so they print\" no longer leaves thin spikes hanging in mid-air.",
+                                          "Step 5 now words a part that holds by its first limit, for example \"First limit: bending, at about 92 lbf\"."
+                                      ],
+                         "size":  19712320,
+                         "sha256":  "1992d2b5ca9403d29a3ce59cf9d47dcdea2b6d2dc9c2510ad7810427950b632e"
+                     },
+                     {
                          "version":  "0.1.1",
                          "date":  "25 December 2026",
                          "whatsNew":  [
